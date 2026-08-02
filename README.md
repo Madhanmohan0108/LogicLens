@@ -1,6 +1,6 @@
 # LogicLens
 
-A local-first coding tutor CLI. It runs your Python or SQL code, and when something breaks — or even when it runs but the logic is wrong — a locally-hosted AI model (via [LM Studio](https://lmstudio.ai/)) explains *why*, not just *what*.
+A local-first coding tutor CLI. It runs your Python or SQL code, and when something breaks or even when it runs but the logic is wrong a locally-hosted AI model (via [LM Studio](https://lmstudio.ai/)) explains *why*, not just *what*.
 
 This is a basic MVP, mainly tested with sample Python and SQL code so far.
 
@@ -70,8 +70,8 @@ python cli.py review ../examples/bad_join.sql
 
 ## Known limitations
 
-- Diagnosis quality depends heavily on the local model's capability. Small models (1B–3B) are good at explaining crashes but can miss subtler logical mistakes (e.g. a `JOIN` that silently drops rows, an off-by-one that doesn't throw an error) — a false "no issues found" is possible.
-- `watch` mode only triggers AI analysis on a crash (non-zero exit code or stderr). It won't catch a program that runs cleanly but returns the wrong answer — use `review`, or the interactive session's expected-output comparison, for that.
+- Diagnosis quality depends heavily on the local model's capability. Small models (1B–3B) are good at explaining crashes but can miss subtler logical mistakes (e.g. a `JOIN` that silently drops rows, an off-by-one that doesn't throw an error) a false "no issues found" is possible.
+- `watch` mode only triggers AI analysis on a crash (non-zero exit code or stderr). It won't catch a program that runs cleanly but returns the wrong answer use `review`, or the interactive session's expected-output comparison, for that.
 - Currently only works on files that already exist on disk (Python and SQL). Pasting code directly, and support for more languages, are on the roadmap.
 
 ## What's next
