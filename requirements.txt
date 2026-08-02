@@ -1,0 +1,6 @@
+click
+rich
+watchdog
+openai
+pydantic
+python-dotenv

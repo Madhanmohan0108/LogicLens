@@ -1,0 +1,16 @@
+# Environments
+venv/
+logiclens.venv/
+logiclens.venv.py38.bak/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets / local config
+.env
+
+# Runtime data
+data/
+src/data/
